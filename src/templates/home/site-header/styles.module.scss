@@ -1,5 +1,6 @@
 @use '@/styles/mixins' as *;
 @use '@/styles/breakpoints' as *;
+
 .site-header {
   display: flex;
   flex-direction: column;
@@ -8,6 +9,7 @@
   flex-shrink: 0;
   width: 100%;
 }
+
 .header-bar {
   display: flex;
   height: 9.1rem;
@@ -16,20 +18,24 @@
   position: relative;
   flex-shrink: 0;
   width: 100%;
+
   @include mediaMaxWidth($mobile) {
     height: 6.4rem;
   }
 }
+
 .brand-lockup {
   display: flex;
   gap: 1rem;
   align-items: center;
   position: relative;
   flex-shrink: 0;
+
   @include mediaMaxWidth($mobile) {
     gap: 0.7rem;
   }
 }
+
 .brand-mark-surface {
   background-color: var(--color-pink-three-glass-52);
   display: flex;
@@ -40,36 +46,46 @@
   flex-shrink: 0;
   width: 3.6rem;
   height: 3.6rem;
+
   @include mediaMaxWidth($mobile) {
     border-radius: 1.0667rem;
     width: 3.2rem;
     height: 3.2rem;
   }
 }
+
 [data-theme='glimpse'] .brand-mark-surface {
   background-color: var(--color-blue-three-glass-63);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-blue-three-glass-63);
   }
 }
+
 [data-theme='unfold'] .brand-mark-surface {
   background-color: var(--color-green-three-glass-63);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-green-three-glass-63);
   }
 }
+
 [data-theme='stillness'] .brand-mark-surface {
   background-color: var(--color-purple-three-glass-63);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-purple-three-glass-63);
   }
 }
+
 [data-theme='remarkable'] .brand-mark-surface {
   background-color: var(--color-orange-three-glass-63);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-orange-three-glass-63);
   }
 }
+
 .icon-book-open {
   position: relative;
   flex-shrink: 0;
@@ -77,12 +93,14 @@
   height: 2.1rem;
   background-image: url('@/assets/svg/verbo/icon-book-open.svg');
   background-size: 100% 100%;
+
   @include mediaMaxWidth($mobile) {
     width: 1.8667rem;
     height: 1.8667rem;
     background-image: url('@/assets/svg/verbo/icon-book-open-7954f64.svg');
   }
 }
+
 .brand-wordmark {
   display: flex;
   font-weight: 600;
@@ -93,46 +111,58 @@
   font-size: 2.9rem;
   letter-spacing: -0.145rem;
   white-space: nowrap;
+
   @include mediaMaxWidth($mobile) {
     line-height: 3rem;
     font-size: 2.5rem;
     letter-spacing: -0.125rem;
   }
 }
+
 .brand-name {
   position: relative;
   flex-shrink: 0;
   color: var(--color-black);
 }
+
 .brand-period {
   position: relative;
   flex-shrink: 0;
   color: var(--color-pink);
 }
+
 [data-theme='glimpse'] .brand-period {
   color: var(--color-blue);
+
   @include mediaMaxWidth($mobile) {
     color: var(--color-blue);
   }
 }
+
 [data-theme='unfold'] .brand-period {
   color: var(--color-green);
+
   @include mediaMaxWidth($mobile) {
     color: var(--color-green);
   }
 }
+
 [data-theme='stillness'] .brand-period {
   color: var(--color-purple);
+
   @include mediaMaxWidth($mobile) {
     color: var(--color-purple);
   }
 }
+
 [data-theme='remarkable'] .brand-period {
   color: var(--color-orange);
+
   @include mediaMaxWidth($mobile) {
     color: var(--color-orange);
   }
 }
+
 .site-category-badge {
   @include glass-rim(0.21);
   background-color: var(--color-white-glass-42);
@@ -144,12 +174,14 @@
   position: relative;
   border-radius: 5rem;
   flex-shrink: 0;
+
   @include mediaMaxWidth($mobile) {
     gap: 0.6rem;
     padding-inline: 1rem;
     padding-block: 0.7rem;
   }
 }
+
 .site-category-dot {
   position: relative;
   flex-shrink: 0;
@@ -158,30 +190,39 @@
   background-image: url('@/assets/svg/verbo/site-category-dot.svg');
   background-size: 100% 100%;
 }
+
 [data-theme='glimpse'] .site-category-dot {
   background-image: url('@/assets/svg/verbo/site-category-dot-9c1193f.svg');
+
   @include mediaMaxWidth($mobile) {
     background-image: url('@/assets/svg/verbo/site-category-dot-9c1193f.svg');
   }
 }
+
 [data-theme='unfold'] .site-category-dot {
   background-image: url('@/assets/svg/verbo/site-category-dot-5d2c353.svg');
+
   @include mediaMaxWidth($mobile) {
     background-image: url('@/assets/svg/verbo/site-category-dot-5d2c353.svg');
   }
 }
+
 [data-theme='stillness'] .site-category-dot {
   background-image: url('@/assets/svg/verbo/site-category-dot-17d7ced.svg');
+
   @include mediaMaxWidth($mobile) {
     background-image: url('@/assets/svg/verbo/site-category-dot-17d7ced.svg');
   }
 }
+
 [data-theme='remarkable'] .site-category-dot {
   background-image: url('@/assets/svg/verbo/site-category-dot-2a18e66.svg');
+
   @include mediaMaxWidth($mobile) {
     background-image: url('@/assets/svg/verbo/site-category-dot-2a18e66.svg');
   }
 }
+
 .site-category-label {
   font-weight: 500;
   line-height: 1.5rem;
@@ -191,12 +232,14 @@
   color: var(--color-black-two);
   letter-spacing: 0.108rem;
   white-space: nowrap;
+
   @include mediaMaxWidth($mobile) {
     line-height: 1.2rem;
     font-size: 1rem;
     letter-spacing: 0.06rem;
   }
 }
+
 .header-divider {
   background-color: var(--color-purple-three);
   height: 0.1rem;
@@ -209,6 +252,7 @@
   display: flex;
   align-items: center;
   gap: 1.2rem;
+
   @include mediaMaxWidth($mobile) {
     gap: 0.6rem;
   }
@@ -223,6 +267,7 @@
   height: 4.2rem;
   border-radius: 50%;
   background-color: var(--color-white-glass-42);
+
   @include mediaMaxWidth($mobile) {
     width: 3.6rem;
     height: 3.6rem;
@@ -232,6 +277,7 @@
 .mode-icon {
   width: 2.1rem;
   height: 2.1rem;
+
   @include mediaMaxWidth($mobile) {
     width: 1.9rem;
     height: 1.9rem;

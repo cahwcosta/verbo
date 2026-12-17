@@ -4,9 +4,9 @@
   }
 }
 
-// Figma glass adds a specular rim at the edge of a translucent surface.
 @mixin glass-rim($highlight) {
   box-shadow: inset 0 0 0 0.1rem #fff;
+
   [data-mode='dark'] & {
     box-shadow: inset 0 0 0 0.1rem rgba(white, $highlight * 0.65);
   }

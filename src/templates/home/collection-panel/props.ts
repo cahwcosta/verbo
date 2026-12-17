@@ -1,5 +1,6 @@
 import type { WordEntry } from '@/api/get-words/response';
 import type { WordSource } from '@/api';
+
 export interface CollectionPanelProps {
   words: WordEntry[];
   index: number;

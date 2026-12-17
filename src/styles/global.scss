@@ -2,9 +2,11 @@
 @use './fonts';
 @use './breakpoints' as *;
 @use './mixins' as *;
+
 * {
   box-sizing: border-box;
 }
+
 body,
 h1,
 h2,
@@ -12,39 +14,48 @@ p,
 ul {
   margin: 0;
 }
+
 ul {
   list-style: none;
   padding: 0;
 }
+
 html {
   font-size: calc(100vw / 1920 * 10);
+
   @include mediaMaxWidth($desktop1024) {
     font-size: calc(100vw / 1024 * 10);
   }
+
   @include mediaMaxWidth($mobile) {
     font-size: calc(100vw / 390 * 10);
   }
 }
+
 body {
   -webkit-font-smoothing: antialiased;
   font: 1.6rem var(--font-alexandria);
   color: var(--color-black);
   background: var(--color-grey-three);
 }
+
 button,
 select {
   font: inherit;
   color: inherit;
 }
+
 button {
   border: 0;
   cursor: pointer;
   text-align: inherit;
   padding: 0;
 }
+
 button:disabled {
   cursor: default;
 }
+
 :focus-visible {
   outline: 0.2rem solid var(--color-black-two);
   outline-offset: 0.2rem;

@@ -1,5 +1,6 @@
 @use '@/styles/mixins' as *;
 @use '@/styles/breakpoints' as *;
+
 .collection-panel {
   background-color: var(--color-white-glass-40);
   border-width: 0.1rem;
@@ -15,9 +16,11 @@
   position: relative;
   border-radius: 3rem;
   box-shadow: 0rem 1.6rem 4.2rem 0rem #32344924;
+
   @include mediaMaxWidth($desktop1024) {
     width: 100%;
   }
+
   @include mediaMaxWidth($mobile) {
     gap: 1.4rem;
     padding: 1.6rem;
@@ -26,6 +29,7 @@
     width: 100%;
   }
 }
+
 .collection-header {
   display: flex;
   align-items: center;
@@ -34,6 +38,7 @@
   flex-shrink: 0;
   width: 100%;
 }
+
 .collection-heading {
   font-weight: 500;
   line-height: 3rem;
@@ -43,6 +48,7 @@
   color: var(--color-black);
   letter-spacing: -0.075rem;
   white-space: nowrap;
+
   @include mediaMaxWidth($mobile) {
     translate: 0 0.1rem;
     line-height: 2.8rem;
@@ -50,6 +56,7 @@
     letter-spacing: -0.066rem;
   }
 }
+
 .collection-status-badge {
   @include glass-rim(0.28);
   background-color: var(--color-white-glass-36);
@@ -61,6 +68,7 @@
   border-radius: 5rem;
   flex-shrink: 0;
 }
+
 .collection-status-label {
   font-weight: 500;
   line-height: 1.3rem;
@@ -70,6 +78,7 @@
   color: var(--color-black-two);
   white-space: nowrap;
 }
+
 .collection-list {
   display: flex;
   flex-direction: column;
@@ -78,12 +87,14 @@
   position: relative;
   flex-shrink: 0;
   width: 100%;
+
   @include mediaMaxWidth($mobile) {
     &[aria-busy='true'] {
       min-height: calc(5 * 4.4rem + 4 * 0.6rem);
     }
   }
 }
+
 .option-selected {
   @include glass-rim(0.14);
   background-color: var(--color-pink-two-glass-32);
@@ -96,36 +107,46 @@
   flex-shrink: 0;
   width: 100%;
   min-height: 4.5rem;
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-purple-two-glass-32);
     padding-inline: 1rem;
     min-height: 4.4rem;
   }
 }
+
 [data-theme='glimpse'] .option-selected {
   background-color: var(--color-blue-two-glass-41);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-blue-two-glass-41);
   }
 }
+
 [data-theme='unfold'] .option-selected {
   background-color: var(--color-green-two-glass-41);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-green-two-glass-41);
   }
 }
+
 [data-theme='stillness'] .option-selected {
   background-color: var(--color-purple-two-glass-41);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-purple-two-glass-41);
   }
 }
+
 [data-theme='remarkable'] .option-selected {
   background-color: var(--color-orange-two-glass-41);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-orange-two-glass-41);
   }
 }
+
 .option-default {
   @include glass-rim(0.38);
   background-color: var(--color-white-glass-31);
@@ -138,11 +159,13 @@
   flex-shrink: 0;
   width: 100%;
   min-height: 4.5rem;
+
   @include mediaMaxWidth($mobile) {
     padding-inline: 1rem;
     min-height: 4.4rem;
   }
 }
+
 .collection-option-content {
   display: flex;
   gap: 1.3rem;
@@ -150,10 +173,12 @@
   position: relative;
   flex-shrink: 0;
   min-width: 0;
+
   @include mediaMaxWidth($mobile) {
     gap: 1rem;
   }
 }
+
 .collection-option-index-badge {
   background-color: var(--color-white);
   display: flex;
@@ -165,6 +190,7 @@
   flex-shrink: 0;
   width: 2.8rem;
 }
+
 .collection-option-index {
   font-weight: 500;
   line-height: 1.3rem;
@@ -174,6 +200,7 @@
   color: var(--color-black-two);
   white-space: nowrap;
 }
+
 .collection-option-label {
   font-weight: inherit;
   line-height: 1.8rem;
@@ -183,10 +210,12 @@
   color: var(--color-black);
   white-space: normal;
   overflow-wrap: anywhere;
+
   &::first-letter {
     text-transform: uppercase;
   }
 }
+
 .icon-check {
   position: relative;
   flex-shrink: 0;
@@ -195,6 +224,7 @@
   background-image: url('@/assets/svg/verbo/icon-check.svg');
   background-size: 100% 100%;
 }
+
 .collection-divider {
   background-color: var(--color-grey-two);
   height: 0.1rem;
@@ -202,6 +232,7 @@
   flex-shrink: 0;
   width: 100%;
 }
+
 .source-form {
   display: flex;
   flex-direction: column;
@@ -210,10 +241,12 @@
   position: relative;
   flex-shrink: 0;
   width: 100%;
+
   @include mediaMaxWidth($mobile) {
     gap: 0.8rem;
   }
 }
+
 .source-label {
   font-weight: 500;
   line-height: 1.6rem;
@@ -223,6 +256,7 @@
   color: var(--color-black-two);
   white-space: nowrap;
 }
+
 .source-select {
   @include glass-rim(0.18);
   background-color: var(--color-white-glass-40);
@@ -239,24 +273,31 @@
   flex-shrink: 0;
   width: 100%;
 }
+
 [data-theme='glimpse'] .source-select {
   border-color: var(--color-blue-three);
+
   @include mediaMaxWidth($mobile) {
     border-color: var(--color-blue-three);
   }
 }
+
 [data-theme='unfold'] .source-select {
   border-color: var(--color-green-three);
+
   @include mediaMaxWidth($mobile) {
     border-color: var(--color-green-three);
   }
 }
+
 [data-theme='remarkable'] .source-select {
   border-color: var(--color-orange-three);
+
   @include mediaMaxWidth($mobile) {
     border-color: var(--color-orange-three);
   }
 }
+
 .source-value {
   font-weight: 400;
   line-height: 1.8rem;
@@ -266,6 +307,7 @@
   color: var(--color-black);
   white-space: nowrap;
 }
+
 .icon-chevron-down {
   position: relative;
   flex-shrink: 0;
@@ -274,6 +316,7 @@
   background-image: url('@/assets/svg/verbo/icon-chevron-down.svg');
   background-size: 100% 100%;
 }
+
 .button-fetch-words {
   background-color: var(--color-pink-two-glass-44);
   display: flex;
@@ -287,30 +330,39 @@
   flex-shrink: 0;
   width: 100%;
 }
+
 [data-theme='glimpse'] .button-fetch-words {
   background-color: var(--color-blue-two-glass-47);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-blue-two-glass-47);
   }
 }
+
 [data-theme='unfold'] .button-fetch-words {
   background-color: var(--color-green-two-glass-47);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-green-two-glass-47);
   }
 }
+
 [data-theme='stillness'] .button-fetch-words {
   background-color: var(--color-purple-two-glass-47);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-purple-two-glass-47);
   }
 }
+
 [data-theme='remarkable'] .button-fetch-words {
   background-color: var(--color-orange-two-glass-47);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-orange-two-glass-47);
   }
 }
+
 .fetch-words-label {
   font-weight: 600;
   line-height: 1.8rem;
@@ -320,6 +372,7 @@
   color: var(--color-black);
   white-space: nowrap;
 }
+
 .icon-refresh {
   position: relative;
   flex-shrink: 0;
@@ -328,9 +381,11 @@
   background-image: url('@/assets/svg/verbo/icon-refresh.svg');
   background-size: 100% 100%;
 }
+
 .option-selected {
   font-weight: 600;
 }
+
 .source-input {
   position: absolute;
   inset: 0;
@@ -338,15 +393,19 @@
   opacity: 0;
   cursor: pointer;
 }
+
 .source-select:focus-within {
   outline: 0.2rem solid currentColor;
 }
+
 .status {
   font-size: 1.4rem;
+
   &:empty {
     position: absolute;
   }
 }
+
 .collection-list > li {
   width: 100%;
 }
@@ -384,6 +443,7 @@
 [data-mode='dark'] .icon-chevron-down {
   filter: brightness(0) invert(1);
 }
+
 [data-mode='dark'] .fetch-words-label {
   color: var(--color-button-ink);
 }

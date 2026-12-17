@@ -1,5 +1,6 @@
 @use '@/styles/mixins' as *;
 @use '@/styles/breakpoints' as *;
+
 .flashcard {
   background-color: var(--color-white-glass-40);
   border-width: 0.1rem;
@@ -14,14 +15,17 @@
   box-shadow: 0rem 1.6rem 4.2rem 0rem #32344924;
   flex-shrink: 0;
   width: 89.6rem;
+
   @include mediaMaxWidth($desktop1024) {
     width: 100%;
   }
+
   @include mediaMaxWidth($mobile) {
     border-radius: 2.4rem;
     width: 100%;
   }
 }
+
 .flashcard-hero {
   background-color: var(--color-purple-three);
   display: flex;
@@ -32,62 +36,80 @@
   flex-shrink: 0;
   width: 100%;
   min-height: 23.5rem;
+
   @include mediaMaxWidth($mobile) {
     min-height: 15.5rem;
   }
 }
+
 [data-theme='glimpse'] .flashcard-hero {
   background-color: var(--color-blue-three);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-blue-three);
   }
 }
+
 [data-theme='unfold'] .flashcard-hero {
   background-color: var(--color-green-three);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-green-three);
   }
 }
+
 [data-theme='remarkable'] .flashcard-hero {
   background-color: var(--color-yellow-three);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-yellow-three);
   }
 }
+
 .decor-hero-mist {
   position: absolute;
   inset: 0;
   background-image: url('@/assets/svg/verbo/decor-hero-mist.svg');
   background-size: 100% 100%;
   pointer-events: none;
+
   @include mediaMaxWidth($mobile) {
     background-image: url('@/assets/webp/verbo/decor-hero-mist-382446d.webp');
   }
 }
+
 [data-theme='glimpse'] .decor-hero-mist {
   background-image: url('@/assets/svg/verbo/decor-hero-mist-1c95db0.svg');
+
   @include mediaMaxWidth($mobile) {
     background-image: url('@/assets/webp/verbo/decor-hero-mist-64996b3.webp');
   }
 }
+
 [data-theme='unfold'] .decor-hero-mist {
   background-image: url('@/assets/svg/verbo/decor-hero-mist-7fcc173.svg');
+
   @include mediaMaxWidth($mobile) {
     background-image: url('@/assets/webp/verbo/decor-hero-mist-5ce8d08.webp');
   }
 }
+
 [data-theme='stillness'] .decor-hero-mist {
   background-image: url('@/assets/svg/verbo/decor-hero-mist-5f8d6f6.svg');
+
   @include mediaMaxWidth($mobile) {
     background-image: url('@/assets/webp/verbo/decor-hero-mist-6569d84.webp');
   }
 }
+
 [data-theme='remarkable'] .decor-hero-mist {
   background-image: url('@/assets/svg/verbo/decor-hero-mist-d58f174.svg');
+
   @include mediaMaxWidth($mobile) {
     background-image: url('@/assets/webp/verbo/decor-hero-mist-3be6eba.webp');
   }
 }
+
 .decor-hero-glass {
   @include glass-rim(0.3);
   position: absolute;
@@ -96,11 +118,13 @@
   border-top-left-radius: 2.9rem;
   border-top-right-radius: 2.9rem;
   pointer-events: none;
+
   @include mediaMaxWidth($mobile) {
     border-top-left-radius: 2.3rem;
     border-top-right-radius: 2.3rem;
   }
 }
+
 .decor-orb-position {
   position: absolute;
   height: 18.8rem;
@@ -108,6 +132,7 @@
   overflow: hidden;
   top: 2.5rem;
   width: 23rem;
+
   @include mediaMaxWidth($mobile) {
     height: 10.34rem;
     left: 22.25rem;
@@ -115,6 +140,7 @@
     width: 12.65rem;
   }
 }
+
 .decor-orb {
   position: absolute;
   left: 2.3rem;
@@ -123,6 +149,7 @@
   top: 0.7rem;
   background-image: url('@/assets/svg/verbo/decor-orb.svg');
   background-size: 100% 100%;
+
   @include mediaMaxWidth($mobile) {
     left: 1.265rem;
     width: 9.57rem;
@@ -131,30 +158,39 @@
     background-image: url('@/assets/webp/verbo/decor-orb-2a98989.webp');
   }
 }
+
 [data-theme='glimpse'] .decor-orb {
   background-image: url('@/assets/svg/verbo/decor-orb-9fbbebf.svg');
+
   @include mediaMaxWidth($mobile) {
     background-image: url('@/assets/webp/verbo/decor-orb-ef9d622.webp');
   }
 }
+
 [data-theme='unfold'] .decor-orb {
   background-image: url('@/assets/svg/verbo/decor-orb-e13c71b.svg');
+
   @include mediaMaxWidth($mobile) {
     background-image: url('@/assets/webp/verbo/decor-orb-73f8db9.webp');
   }
 }
+
 [data-theme='stillness'] .decor-orb {
   background-image: url('@/assets/svg/verbo/decor-orb-2a034f0.svg');
+
   @include mediaMaxWidth($mobile) {
     background-image: url('@/assets/webp/verbo/decor-orb-8ed6cb3.webp');
   }
 }
+
 [data-theme='remarkable'] .decor-orb {
   background-image: url('@/assets/svg/verbo/decor-orb-1147c0c.svg');
+
   @include mediaMaxWidth($mobile) {
     background-image: url('@/assets/webp/verbo/decor-orb-b4d2ad7.webp');
   }
 }
+
 .flashcard-hero-content {
   display: flex;
   flex: 1 0 0;
@@ -167,11 +203,13 @@
   position: relative;
   width: 100%;
   gap: 1rem;
+
   @include mediaMaxWidth($mobile) {
     padding-inline: 1.8rem;
     padding-block: 1.6rem;
   }
 }
+
 .flashcard-meta {
   display: flex;
   align-items: center;
@@ -180,6 +218,7 @@
   flex-shrink: 0;
   width: 100%;
 }
+
 .flashcard-type-badge {
   @include glass-rim(0.25);
   background-color: var(--color-white-glass-47);
@@ -191,12 +230,14 @@
   position: relative;
   border-radius: 5rem;
   flex-shrink: 0;
+
   @include mediaMaxWidth($mobile) {
     gap: 0.6rem;
     padding-inline: 0.9rem;
     padding-block: 0.6rem;
   }
 }
+
 .flashcard-type-dot {
   position: relative;
   flex-shrink: 0;
@@ -205,30 +246,39 @@
   background-image: url('@/assets/svg/verbo/flashcard-type-dot.svg');
   background-size: 100% 100%;
 }
+
 [data-theme='glimpse'] .flashcard-type-dot {
   background-image: url('@/assets/svg/verbo/flashcard-type-dot-e26167b.svg');
+
   @include mediaMaxWidth($mobile) {
     background-image: url('@/assets/svg/verbo/flashcard-type-dot-e26167b.svg');
   }
 }
+
 [data-theme='unfold'] .flashcard-type-dot {
   background-image: url('@/assets/svg/verbo/flashcard-type-dot-1354750.svg');
+
   @include mediaMaxWidth($mobile) {
     background-image: url('@/assets/svg/verbo/flashcard-type-dot-1354750.svg');
   }
 }
+
 [data-theme='stillness'] .flashcard-type-dot {
   background-image: url('@/assets/svg/verbo/flashcard-type-dot-daeb6fd.svg');
+
   @include mediaMaxWidth($mobile) {
     background-image: url('@/assets/svg/verbo/flashcard-type-dot-daeb6fd.svg');
   }
 }
+
 [data-theme='remarkable'] .flashcard-type-dot {
   background-image: url('@/assets/svg/verbo/flashcard-type-dot-273731c.svg');
+
   @include mediaMaxWidth($mobile) {
     background-image: url('@/assets/svg/verbo/flashcard-type-dot-273731c.svg');
   }
 }
+
 .flashcard-type-label {
   font-weight: 600;
   line-height: 1.3rem;
@@ -238,12 +288,14 @@
   color: var(--color-black-two);
   letter-spacing: 0.099rem;
   white-space: nowrap;
+
   @include mediaMaxWidth($mobile) {
     line-height: 1.2rem;
     font-size: 1rem;
     letter-spacing: 0.09rem;
   }
 }
+
 .flashcard-position-badge {
   @include glass-rim(0.25);
   background-color: var(--color-white-glass-47);
@@ -254,6 +306,7 @@
   position: relative;
   border-radius: 5rem;
   flex-shrink: 0;
+
   @include mediaMaxWidth($mobile) {
     height: 2.6rem;
     justify-content: center;
@@ -262,30 +315,39 @@
     width: 6rem;
   }
 }
+
 [data-theme='glimpse'] .flashcard-position-badge {
   justify-content: center;
+
   @include mediaMaxWidth($mobile) {
     justify-content: center;
   }
 }
+
 [data-theme='unfold'] .flashcard-position-badge {
   justify-content: center;
+
   @include mediaMaxWidth($mobile) {
     justify-content: center;
   }
 }
+
 [data-theme='stillness'] .flashcard-position-badge {
   justify-content: center;
+
   @include mediaMaxWidth($mobile) {
     justify-content: center;
   }
 }
+
 [data-theme='remarkable'] .flashcard-position-badge {
   justify-content: center;
+
   @include mediaMaxWidth($mobile) {
     justify-content: center;
   }
 }
+
 .flashcard-position-label {
   font-weight: 500;
   line-height: 1.5rem;
@@ -295,16 +357,19 @@
   color: var(--color-black-two);
   letter-spacing: 0.096rem;
   white-space: nowrap;
+
   @include mediaMaxWidth($mobile) {
     line-height: 1.4rem;
     font-size: 1.1rem;
     letter-spacing: 0.088rem;
   }
 }
+
 .flashcard-word {
   @include mediaMaxWidth($mobile) {
     translate: 0 0.05rem;
   }
+
   font-weight: 300;
   line-height: 10.5rem;
   position: relative;
@@ -316,15 +381,18 @@
   overflow-wrap: anywhere;
   width: 100%;
   z-index: 1;
+
   @include mediaMaxWidth($mobile) {
     line-height: 4.6rem;
     font-size: 3.8rem;
     letter-spacing: -0.19rem;
   }
+
   &::first-letter {
     text-transform: uppercase;
   }
 }
+
 .flashcard-body {
   display: flex;
   flex-direction: column;
@@ -335,12 +403,14 @@
   position: relative;
   flex-shrink: 0;
   width: 100%;
+
   @include mediaMaxWidth($mobile) {
     gap: 1.4rem;
     padding-inline: 1.8rem;
     padding-block: 1.6rem;
   }
 }
+
 .definition-section {
   display: flex;
   flex-direction: column;
@@ -349,11 +419,13 @@
   position: relative;
   flex-shrink: 0;
   width: 100%;
+
   @include mediaMaxWidth($mobile) {
     gap: 0.6rem;
     min-height: 8.6rem;
   }
 }
+
 .definition-label {
   font-weight: 600;
   line-height: 1.5rem;
@@ -363,12 +435,14 @@
   color: var(--color-black-two);
   letter-spacing: 0.144rem;
   white-space: nowrap;
+
   @include mediaMaxWidth($mobile) {
     line-height: 1.4rem;
     font-size: 1.1rem;
     letter-spacing: 0.132rem;
   }
 }
+
 .definition-copy {
   font-weight: 400;
   line-height: 3rem;
@@ -379,15 +453,18 @@
   color: var(--color-black);
   width: min-content;
   overflow-wrap: anywhere;
+
   @include mediaMaxWidth($mobile) {
     line-height: 2.2rem;
     min-height: 4.4rem;
     font-size: 1.5rem;
   }
+
   &::first-letter {
     text-transform: uppercase;
   }
 }
+
 .example-section {
   display: flex;
   flex-direction: column;
@@ -396,10 +473,12 @@
   position: relative;
   flex-shrink: 0;
   width: 100%;
+
   @include mediaMaxWidth($mobile) {
     gap: 0.6rem;
   }
 }
+
 .example-label {
   font-weight: 600;
   line-height: 1.5rem;
@@ -409,12 +488,14 @@
   color: var(--color-black-two);
   letter-spacing: 0.144rem;
   white-space: nowrap;
+
   @include mediaMaxWidth($mobile) {
     line-height: 1.4rem;
     font-size: 1.1rem;
     letter-spacing: 0.132rem;
   }
 }
+
 .example-callout {
   @include glass-rim(0.34);
   background-color: var(--color-white-glass-24);
@@ -426,12 +507,14 @@
   border-radius: 1.4rem;
   flex-shrink: 0;
   width: 100%;
+
   @include mediaMaxWidth($mobile) {
     padding-inline: 1.2rem;
     padding-block: 0.8rem;
     min-height: 6rem;
   }
 }
+
 .example-copy {
   flex: 1 0 0;
   font-weight: 400;
@@ -441,14 +524,17 @@
   font-size: 1.8rem;
   color: var(--color-black-two);
   overflow-wrap: anywhere;
+
   @include mediaMaxWidth($mobile) {
     line-height: 2.1rem;
     font-size: 1.4rem;
   }
+
   &::first-letter {
     text-transform: uppercase;
   }
 }
+
 .flashcard-divider {
   background-color: var(--color-grey-two);
   height: 0.1rem;
@@ -456,6 +542,7 @@
   flex-shrink: 0;
   width: 100%;
 }
+
 .flashcard-pagination {
   display: flex;
   align-items: center;
@@ -465,11 +552,13 @@
   position: relative;
   flex-shrink: 0;
   width: 100%;
+
   @include mediaMaxWidth($mobile) {
     padding-inline: 1.8rem;
     padding-block: 0.9rem;
   }
 }
+
 .button-previous {
   @include glass-rim(0.28);
   background-color: var(--color-white-glass-31);
@@ -481,35 +570,45 @@
   flex-shrink: 0;
   width: 4.2rem;
   height: 4.2rem;
+
   @include mediaMaxWidth($mobile) {
     width: 4.4rem;
     height: 4.4rem;
   }
 }
+
 [data-theme='glimpse'] .button-previous {
   background-color: var(--color-blue-three-glass-51);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-blue-three-glass-51);
   }
 }
+
 [data-theme='unfold'] .button-previous {
   background-color: var(--color-green-three-glass-51);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-green-three-glass-51);
   }
 }
+
 [data-theme='stillness'] .button-previous {
   background-color: var(--color-purple-three-glass-51);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-purple-three-glass-51);
   }
 }
+
 [data-theme='remarkable'] .button-previous {
   background-color: var(--color-orange-three-glass-51);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-orange-three-glass-51);
   }
 }
+
 .icon-arrow-left {
   position: relative;
   flex-shrink: 0;
@@ -518,6 +617,7 @@
   background-image: url('@/assets/svg/verbo/icon-arrow-left.svg');
   background-size: 100% 100%;
 }
+
 .pagination-status {
   font-weight: 500;
   line-height: 1.6rem;
@@ -526,11 +626,13 @@
   font-size: 1.3rem;
   color: var(--color-black-two);
   white-space: nowrap;
+
   @include mediaMaxWidth($mobile) {
     line-height: 1.6rem;
     font-size: 1.2rem;
   }
 }
+
 .button-next {
   @include glass-rim(0.28);
   background-color: var(--color-purple-three-glass-49);
@@ -542,35 +644,45 @@
   flex-shrink: 0;
   width: 4.2rem;
   height: 4.2rem;
+
   @include mediaMaxWidth($mobile) {
     width: 4.4rem;
     height: 4.4rem;
   }
 }
+
 [data-theme='glimpse'] .button-next {
   background-color: var(--color-blue-three-glass-51);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-blue-three-glass-51);
   }
 }
+
 [data-theme='unfold'] .button-next {
   background-color: var(--color-green-three-glass-51);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-green-three-glass-51);
   }
 }
+
 [data-theme='stillness'] .button-next {
   background-color: var(--color-purple-three-glass-51);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-purple-three-glass-51);
   }
 }
+
 [data-theme='remarkable'] .button-next {
   background-color: var(--color-white-glass-31);
+
   @include mediaMaxWidth($mobile) {
     background-color: var(--color-white-glass-31);
   }
 }
+
 .icon-arrow-right {
   position: relative;
   flex-shrink: 0;
@@ -617,6 +729,7 @@
 [data-mode='dark'] .decor-hero-mist {
   opacity: 0.24;
 }
+
 [data-mode='dark'] .icon-arrow-left,
 [data-mode='dark'] .icon-arrow-right {
   filter: brightness(0) invert(1);
