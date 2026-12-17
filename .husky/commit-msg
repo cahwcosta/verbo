@@ -1,0 +1,1 @@
+head -n 1 "$1" | LC_ALL=C grep -Eq '^(feat|fix|docs|style|refactor|test|chore|perf|ci|build|temp)\([a-z0-9-]+\): [a-z0-9][a-z0-9 /_-]{0,99}$'

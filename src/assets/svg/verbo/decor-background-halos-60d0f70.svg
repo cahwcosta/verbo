@@ -1,0 +1,41 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="390" height="1220" viewBox="0 0 390 1220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="decor-background-halos" clip-path="url(#clip0_0_29)">
+<g id="decor-halo-01" opacity="0.84" filter="url(#filter0_f_0_29)">
+<ellipse cx="98.5" cy="280" rx="192.5" ry="160" fill="#EBE0EE"/>
+</g>
+<g id="decor-halo-02" opacity="0.53" filter="url(#filter1_f_0_29)">
+<ellipse cx="275.5" cy="615" rx="175.5" ry="160" fill="#CDA5EB"/>
+</g>
+<g id="decor-halo-03" opacity="0.48" filter="url(#filter2_f_0_29)">
+<ellipse cx="306" cy="376.5" rx="161" ry="187.5" fill="#C2E1F6"/>
+</g>
+<g id="decor-halo-04" opacity="0.74" filter="url(#filter3_f_0_29)">
+<ellipse cx="95" cy="926" rx="201" ry="186" fill="#FCC2D8"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_29" x="-314" y="-100" width="825" height="760" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="110" result="effect1_foregroundBlur_0_29"/>
+</filter>
+<filter id="filter1_f_0_29" x="-110" y="245" width="771" height="740" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="105" result="effect1_foregroundBlur_0_29"/>
+</filter>
+<filter id="filter2_f_0_29" x="-25" y="19" width="662" height="715" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="85" result="effect1_foregroundBlur_0_29"/>
+</filter>
+<filter id="filter3_f_0_29" x="-276" y="570" width="742" height="712" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="85" result="effect1_foregroundBlur_0_29"/>
+</filter>
+<clipPath id="clip0_0_29">
+<rect width="390" height="1220" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,121 @@
+@use '@/styles/mixins' as *;
+@use '@/styles/breakpoints' as *;
+.caderno {
+  background-color: var(--color-grey-three);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  min-height: 100vh;
+  overflow: clip;
+  width: 100%;
+}
+.decor-background-glow {
+  position: absolute;
+  height: 108rem;
+  left: 0;
+  top: 0;
+  width: 100%;
+  background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1920 1080' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-54.437 46 -81.778 -30.621 961.23 511.03)'><stop stop-color='rgba(237,226,240,1)' offset='0'/><stop stop-color='rgba(241,245,248,0)' offset='1'/></radialGradient></defs></svg>");
+  pointer-events: none;
+  min-height: 100%;
+}
+.decor-background-halos {
+  position: absolute;
+  height: 108rem;
+  left: 0;
+  top: 0;
+  width: 100%;
+  background-image: url('@/assets/svg/verbo/decor-background-halos.svg');
+  background-size: 100% 100%;
+  pointer-events: none;
+  min-height: 100%;
+  @include mediaMaxWidth($mobile) {
+    height: 122rem;
+    background-image: url('@/assets/webp/verbo/decor-background-halos-f7de0ba.webp');
+  }
+}
+[data-theme='glimpse'] .decor-background-halos {
+  background-image: url('@/assets/svg/verbo/decor-background-halos-b97dc99.svg');
+  @include mediaMaxWidth($mobile) {
+    background-image: url('@/assets/webp/verbo/decor-background-halos-ccbc06d.webp');
+  }
+}
+[data-theme='unfold'] .decor-background-halos {
+  background-image: url('@/assets/svg/verbo/decor-background-halos-485006b.svg');
+  @include mediaMaxWidth($mobile) {
+    background-image: url('@/assets/webp/verbo/decor-background-halos-d64012b.webp');
+  }
+}
+[data-theme='stillness'] .decor-background-halos {
+  background-image: url('@/assets/svg/verbo/decor-background-halos-52f964a.svg');
+  @include mediaMaxWidth($mobile) {
+    background-image: url('@/assets/webp/verbo/decor-background-halos-60d0f70.webp');
+  }
+}
+[data-theme='remarkable'] .decor-background-halos {
+  background-image: url('@/assets/svg/verbo/decor-background-halos-f21eab2.svg');
+  @include mediaMaxWidth($mobile) {
+    background-image: url('@/assets/webp/verbo/decor-background-halos-620fbd0.webp');
+  }
+}
+.page-shell {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  flex-shrink: 0;
+  width: 144rem;
+  @include mediaMaxWidth($desktop1024) {
+    width: calc(100% - 6.4rem);
+  }
+  @include mediaMaxWidth($mobile) {
+    width: calc(100% - 4rem);
+  }
+}
+.study-layout {
+  display: flex;
+  gap: 3.2rem;
+  align-items: flex-start;
+  position: relative;
+  flex-shrink: 0;
+  width: 100%;
+  @include mediaMaxWidth($desktop1024) {
+    flex-direction: column;
+  }
+  @include mediaMaxWidth($mobile) {
+    flex-direction: column;
+    gap: 1.6rem;
+  }
+}
+.main {
+  width: 100%;
+  padding-bottom: 4rem;
+}
+.empty-collection {
+  background-color: var(--color-white-glass-40);
+  border: 0.1rem solid var(--color-white);
+  border-radius: 3rem;
+  color: var(--color-black-two);
+  flex-shrink: 0;
+  font-size: 1.6rem;
+  padding: 2.8rem 3.4rem;
+  width: 89.6rem;
+  @include mediaMaxWidth($desktop1024) {
+    width: 100%;
+  }
+  @include mediaMaxWidth($mobile) {
+    border-radius: 2.4rem;
+    padding: 1.6rem 1.8rem;
+    &[data-loading] {
+      min-height: 43.2rem;
+    }
+  }
+}
+
+[data-mode='dark'] .decor-background-glow {
+  opacity: 0.04;
+}
+[data-mode='dark'] .decor-background-halos {
+  opacity: 0.28;
+}

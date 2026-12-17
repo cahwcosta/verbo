@@ -1,0 +1,33 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="896" height="235" viewBox="0 0 896 235" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="decor-hero-mist" clip-path="url(#clip0_0_20)">
+<g id="decor-mist-01" filter="url(#filter0_f_0_20)">
+<ellipse cx="200" cy="-50" rx="290" ry="140" fill="#FCF5E2"/>
+</g>
+<g id="decor-mist-02" filter="url(#filter1_f_0_20)">
+<ellipse cx="752.5" cy="218.5" rx="212.5" ry="127.5" fill="#79DA93"/>
+</g>
+<g id="decor-mist-03" filter="url(#filter2_f_0_20)">
+<ellipse cx="601" cy="-49" rx="246" ry="117" fill="#C2E1F6"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_20" x="-214" y="-314" width="828" height="528" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="62" result="effect1_foregroundBlur_0_20"/>
+</filter>
+<filter id="filter1_f_0_20" x="420" y="-29" width="665" height="495" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="60" result="effect1_foregroundBlur_0_20"/>
+</filter>
+<filter id="filter2_f_0_20" x="215" y="-306" width="772" height="514" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="70" result="effect1_foregroundBlur_0_20"/>
+</filter>
+<clipPath id="clip0_0_20">
+<rect width="896" height="235" fill="white"/>
+</clipPath>
+</defs>
+</svg>

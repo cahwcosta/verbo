@@ -1,0 +1,100 @@
+@use '@/styles/mixins' as *;
+@use '@/styles/breakpoints' as *;
+.page-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+  align-items: flex-start;
+  padding-bottom: 4.1rem;
+  padding-top: 5.6rem;
+  position: relative;
+  flex-shrink: 0;
+  width: 100%;
+  @include mediaMaxWidth($mobile) {
+    gap: 1.2rem;
+    padding-bottom: 2.2rem;
+    padding-top: 2.5rem;
+  }
+}
+.page-heading {
+  font-weight: 300;
+  line-height: 8rem;
+  font-size: 6.6rem;
+  color: var(--color-black);
+  letter-spacing: -0.33rem;
+  @include mediaMaxWidth($desktop1024) {
+    font-size: 6rem;
+    letter-spacing: -0.3rem;
+  }
+  @include mediaMaxWidth($mobile) {
+    line-height: 4.1rem;
+    font-size: 3.3rem;
+    letter-spacing: -0.165rem;
+  }
+}
+.heading-ending {
+  white-space: nowrap;
+  @include mediaMaxWidth($mobile) {
+    display: block;
+  }
+}
+.heading-highlight {
+  display: inline-block;
+  background-color: var(--color-pink-three-glass-54);
+  padding-inline: 1.8rem;
+  padding-block: 0.6rem;
+  position: relative;
+  border-radius: 2.8rem;
+  box-shadow: 0rem 0.6rem 2.4rem 0rem #32344914;
+  flex-shrink: 0;
+  @include mediaMaxWidth($mobile) {
+    padding-inline: 1rem;
+    padding-block: 0.3rem;
+    border-radius: 1.5rem;
+  }
+}
+[data-theme='glimpse'] .heading-highlight {
+  background-color: var(--color-blue-three-glass-63);
+  @include mediaMaxWidth($mobile) {
+    background-color: var(--color-blue-three-glass-63);
+  }
+}
+[data-theme='unfold'] .heading-highlight {
+  background-color: var(--color-green-three-glass-63);
+  @include mediaMaxWidth($mobile) {
+    background-color: var(--color-green-three-glass-63);
+  }
+}
+[data-theme='stillness'] .heading-highlight {
+  background-color: var(--color-purple-three-glass-63);
+  @include mediaMaxWidth($mobile) {
+    background-color: var(--color-purple-three-glass-63);
+  }
+}
+[data-theme='remarkable'] .heading-highlight {
+  background-color: var(--color-orange-three-glass-63);
+  @include mediaMaxWidth($mobile) {
+    background-color: var(--color-orange-three-glass-63);
+  }
+}
+.intro-copy {
+  font-weight: 400;
+  line-height: 2.4rem;
+  min-width: 100%;
+  position: relative;
+  flex-shrink: 0;
+  font-size: 2rem;
+  color: var(--color-black-two);
+  width: min-content;
+  @include mediaMaxWidth($mobile) {
+    line-height: 2.2rem;
+    min-height: 4.4rem;
+    font-size: 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .heading-highlight {
+    transition: background-color 240ms ease-out;
+  }
+}
